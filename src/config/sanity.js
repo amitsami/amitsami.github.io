@@ -2,7 +2,7 @@ import { createClient } from '@sanity/client';
 import { createImageUrlBuilder } from '@sanity/image-url';
 
 export const sanityClient = createClient({
-    projectId: 'YOUR_PROJECT_ID', // CMS disabled: the site uses the local data in the room components instead
+    projectId: import.meta.env.VITE_SANITY_PROJECT_ID || 'disabled', // CMS disabled unless configured in the environment
     dataset: 'production',
     useCdn: true, // `false` dla środowiska dev, `true` dla produkcji żeby było szybciej
     apiVersion: '2024-03-01', // aktualna data API

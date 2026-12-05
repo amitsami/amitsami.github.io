@@ -39,8 +39,8 @@ npm run build    # production build in /dist
 | Social links and email | `src/components/canvas/rooms/Contact/ContactRoom.jsx` |
 | Link-in-bio page (`/start`) | `public/start/index.html` |
 
-The original CMS (Sanity) is switched off: `projectId` in `src/config/sanity.js` is set to `YOUR_PROJECT_ID`, so the
-site uses the local data above.
+Sanity CMS is disabled by default. Set `VITE_SANITY_PROJECT_ID` to a valid Sanity project ID to enable it; otherwise,
+the site uses the local data above.
 
 ## Contact form
 
