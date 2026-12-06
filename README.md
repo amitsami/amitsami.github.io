@@ -9,8 +9,6 @@ network intrusion detection, cybersecurity and cloud security.
 ## Credits and license
  The code is MIT licensed, see [LICENSE](LICENSE).
 
-Textures that carried his branding were replaced in this project (skill balloons, project cards, journey islands, social image, favicon), but the remaining artwork (corridor, rooms, avatar, doors, sounds) is still his. Before publishing, either get his permission or replace
-those assets with your own or properly licensed ones.
 
 ## Quick start
 
