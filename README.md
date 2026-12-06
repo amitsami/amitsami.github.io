@@ -7,15 +7,9 @@ network intrusion detection, cybersecurity and cloud security.
 - LinkedIn: https://www.linkedin.com/in/amit-hasan-sami-5128bb2a1
 
 ## Credits and license
+ The code is MIT licensed, see [LICENSE](LICENSE).
 
-This site is built on top of the open-source **portfolio-itom** project by **Tomasz "ITom" Szmajda**
-(https://github.com/ITomPoland/portfolio-itom). The code is MIT licensed, see [LICENSE](LICENSE), and the
-original copyright notice must stay in the repository.
-
-The original author states that his personal assets (3D textures, images, sounds, avatar artwork and copywriting)
-are **not** licensed for reuse without his explicit permission. Textures that carried his branding were replaced in this
-project (skill balloons, project cards, journey islands, social image, favicon), but the remaining artwork
-(corridor, rooms, avatar, doors, sounds) is still his. Before publishing, either get his permission or replace
+Textures that carried his branding were replaced in this project (skill balloons, project cards, journey islands, social image, favicon), but the remaining artwork (corridor, rooms, avatar, doors, sounds) is still his. Before publishing, either get his permission or replace
 those assets with your own or properly licensed ones.
 
 ## Quick start
